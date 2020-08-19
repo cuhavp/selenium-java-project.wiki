@@ -6,8 +6,30 @@
 ⭐  cài đặt Java JDK
 
 ⭐  Thiết lập biến môi trường JAVA_HOME
+* Cho [Windows 7](https://medium.com/@tushar0618/setting-java-home-variable-on-windows-7-bab344b6f3c4)
+* Cho [Windows 10](https://mkyong.com/java/how-to-set-java_home-on-windows-10/)
+* Cho [Linux](https://www.baeldung.com/linux/path-variable)
+* Cho MAC OS
 
-⭐  Khỏi tạo 1 dự án Java bằng IntelliJ 
+```From OS X 10.5, Apple introduced a command line tool (/usr/libexec/java_home) which dynamically finds the top Java version specified in Java Preferences for the current user.
+
+Open ~/.bash_profile in any text editor and add:
+
+export JAVA_HOME=$(/usr/libexec/java_home)
+Save and close the file.
+
+Open a Terminal and run the source command to apply the changes:
+
+source ~/.bash_profile
+Now we can check the value of the JAVA_HOME variable:
+
+echo $JAVA_HOME
+The result should be the path to the JDK installation:
+
+/Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
+```
+
+⭐  [Khỏi tạo 1 dự án Java bằng IntelliJ](https://www.jetbrains.com/help/idea/delegate-build-and-run-actions-to-maven.html)
 
 ⭐  Khỏi tạo 1 package
 
