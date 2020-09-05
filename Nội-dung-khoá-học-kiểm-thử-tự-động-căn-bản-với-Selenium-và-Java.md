@@ -28,7 +28,8 @@ The result should be the path to the JDK installation:
 
 /Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
 ```
-
+Download [apache-maven-3.6.3](https://mirror.downloadvn.com/apache/maven/maven-3/3.6.3/source/apache-maven-3.6.3-src.zip).Sau đó giải nén file zip.
+Thêm đường dẫn **your-dir/apache-maven-3.6.3/bin** vào biến **PATH**
 ⭐  [Khỏi tạo 1 dự án Java bằng IntelliJ](https://www.jetbrains.com/help/idea/delegate-build-and-run-actions-to-maven.html)
 
 ⭐  Khỏi tạo 1 package
