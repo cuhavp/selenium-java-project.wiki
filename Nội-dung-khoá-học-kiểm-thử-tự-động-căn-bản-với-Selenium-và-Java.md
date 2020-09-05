@@ -3,7 +3,7 @@
 # Các kỹ năng yêu cầu trước khi tham gia khoá học này:
 ### kiến thức lập trình java ☕ 
 
-⭐  cài đặt Java JDK
+⭐  Cài đặt [Java JDK](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html)
 
 ⭐  Thiết lập biến môi trường JAVA_HOME
 * Cho [Windows 7](https://medium.com/@tushar0618/setting-java-home-variable-on-windows-7-bab344b6f3c4)
