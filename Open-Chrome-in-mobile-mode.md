@@ -9,5 +9,5 @@ ChromeOptions opts = new ChromeOptions();
         
 opts.setExperimentalOption("mobileEmulation", mobileEmulation);
         
-WebDriver driver = new ChromeDriver(opts);
+ new ChromeDriver(opts);
 ```
