@@ -30,7 +30,7 @@ The result should be the path to the JDK installation:
 ```
 
 
-### Download [apache-maven-3.6.3](https://mirror.downloadvn.com/apache/maven/maven-3/3.6.3/source/apache-maven-3.6.3-src.zip).
+### Download [apache-maven-3.6.3](https://mirror.downloadvn.com/apache/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.zip).
 
 Sau đó giải nén file zip.
 
