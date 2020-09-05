@@ -3,9 +3,9 @@
 # Các kỹ năng yêu cầu trước khi tham gia khoá học này:
 ### kiến thức lập trình java ☕ 
 
-⭐  Cài đặt [Java JDK](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html)
+### ⭐  Cài đặt [Java JDK](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html)
 
-⭐  Thiết lập biến môi trường JAVA_HOME
+### ⭐  Thiết lập biến môi trường JAVA_HOME
 * Cho [Windows 7](https://medium.com/@tushar0618/setting-java-home-variable-on-windows-7-bab344b6f3c4)
 * Cho [Windows 10](https://mkyong.com/java/how-to-set-java_home-on-windows-10/)
 * Cho [Linux](https://www.baeldung.com/linux/path-variable)
@@ -28,8 +28,17 @@ The result should be the path to the JDK installation:
 
 /Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
 ```
-Download [apache-maven-3.6.3](https://mirror.downloadvn.com/apache/maven/maven-3/3.6.3/source/apache-maven-3.6.3-src.zip).Sau đó giải nén file zip.
+
+
+### Download [apache-maven-3.6.3](https://mirror.downloadvn.com/apache/maven/maven-3/3.6.3/source/apache-maven-3.6.3-src.zip).
+
+Sau đó giải nén file zip.
+
 Thêm đường dẫn **your-dir/apache-maven-3.6.3/bin** vào biến **PATH**
+
+
+### Java Project:
+
 ⭐  [Khỏi tạo 1 dự án Java bằng IntelliJ](https://www.jetbrains.com/help/idea/delegate-build-and-run-actions-to-maven.html)
 
 ⭐  Khỏi tạo 1 package
