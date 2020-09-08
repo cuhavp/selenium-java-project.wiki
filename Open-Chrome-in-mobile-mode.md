@@ -1,4 +1,4 @@
-
+Follow Chrome documentation about [Mobile Emulator](https://chromedriver.chromium.org/mobile-emulation)
 
 ```
 Map<String, Object> mobileEmulation = new HashMap<>();
