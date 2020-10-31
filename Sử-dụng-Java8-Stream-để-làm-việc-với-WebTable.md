@@ -92,3 +92,4 @@ public class TableTest {
     }
 }
 ```
+--> [Finding Max/Min in a Collection with Java8 Stream](https://www.baeldung.com/java-collection-min-max)
